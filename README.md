@@ -4,7 +4,7 @@
 
 Access the deployed application here:
 
-https://employee-churn-prediction.streamlit.app
+https://employee-churn-prediction-311102.streamlit.app/
 
 ## Project Description
 
